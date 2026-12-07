@@ -16,8 +16,8 @@ ENTRY = (
     "magnifies moves both ways. The April 2024 halving still caps new supply "
     "near 450 BTC a day. The risk is a second AI-fear leg or year-end tax-loss "
     "selling retesting $43,000. Call: Bitcoin closes Christmas Day 2026 at "
-    "$48,500, range $43,000\u2013$52,000, confidence 55%. Wrong if it closes below "
-    "$43,000 on a fresh macro shock or renewed ETF outflows."
+    "$48,500, range $43,000\u2013$52,000, confidence 55%. Wrong if a daily close "
+    "below $43,000 before Christmas on a fresh macro shock or ETF outflows."
 )
 
 
